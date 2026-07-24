@@ -1,0 +1,6 @@
+{
+  "name": "OmniSite Admin & Real Estate CRM",
+  "description": "Single-site management panel for editing site sections, managing real estate property listings, tracking incoming client leads with integrated CRM tools, and analyzing visitor metrics with a live frontend preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
